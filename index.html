@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yasmine · Portfolio</title>
+<meta name="claude:search" content="A personal design portfolio for a Human-Centered Design and Innovation class. It shows two projects: EaseNest, a motorized track that lets a stroller climb New York stairs, and a co-designed ballerina shoe made for a classmate. Clean white pages with full-width teal and burgundy bands, large images of CAD renders and hand sketches.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111416);--ink:light-dark(#15181a,#eef1f2);--mute:light-dark(#5d666b,#a3adb2);--line:light-dark(#e4e7e9,#2a3034);--teal:#1f5f72;--tealbg:light-dark(#e6f1f4,#0f2a33);--wine:#6e1f33;--winebg:light-dark(#f6ecee,#2a1219);--card:light-dark(#fff,#181c1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0 0 12px}img{display:block;max-width:100%;height:auto;border-radius:12px}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+nav b{font:800 18px Manrope,sans-serif}
+nav div{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--teal)}
+</style>
+<nav><div class="w"><b>Yasmine</b><div><a href="#easenest">EaseNest</a><a href="#shoe">Designing the Perfect Shoe</a><a href="#photography">Photography</a><a href="#about">About</a></div></div></nav>
+
+<style>
+.hero{padding:clamp(40px,7vw,90px) 0 clamp(40px,6vw,70px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero .lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);margin-top:20px;max-width:34em}
+.hero .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.hero .tags a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;font-weight:600;font-size:15px;text-decoration:none;color:#fff}
+.collage{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:14px}
+.collage img{width:100%;height:100%;object-fit:cover;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.collage .a{grid-row:1/3}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+</style>
+<header class="hero"><div class="w">
+  <div>
+    <h1>Designing for the people who live with the problem.</h1>
+    <p class="lead">I’m Yasmine, an Operations Research student at Columbia. In Human-Centered Design &amp; Innovation (HCDI), I worked on two projects: a way to get a stroller up New York’s stairs, and a shoe my classmate Meryem would actually choose to wear.</p>
+    <div class="tags"><a href="#easenest" style="background:var(--teal)">EaseNest · Getting from A to B in NYC</a><a href="#shoe" style="background:var(--wine)">Designing the Perfect Shoe</a></div>
+  </div>
+  <div class="collage">
+    <img class="a" src="img/ease_cad.jpg" alt="CAD model of a bassinet stroller with the EaseNest track kit clamped underneath">
+    <img src="img/ease_stoop.jpg" alt="A parent guiding the stroller up a stoop while the motorized track lifts it">
+    <img src="img/shoe_sketch.jpg" alt="Hand sketches of three burgundy ballerina shoes: kitten heel, chunky heel and flat">
+  </div>
+</div></header>
+
+<style>
+.proj{padding:clamp(48px,7vw,88px) 0}
+.proj .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end;margin-bottom:34px}
+.proj h2{font-size:clamp(28px,3.2vw,40px)}
+.proj .kick{font-weight:600;font-size:15px;margin-bottom:14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:14px;color:var(--mute);margin-top:18px}
+.meta b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:34px 0}
+.cols div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.cols h3{font-size:19px;margin-bottom:8px}
+.cols p{font-size:15px;color:var(--mute);margin:0}
+.cols .big{background:none;border:0;padding:0;border-radius:0}
+.big{display:flex;align-items:baseline;gap:12px;margin:6px 0 10px}
+.big b{font:800 clamp(40px,5vw,56px) Manrope,sans-serif;line-height:1}
+.fig{margin:0 0 30px}
+.fig figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;margin:10px 0 34px}
+blockquote{margin:0;font:500 clamp(20px,2.2vw,25px)/1.35 Manrope,sans-serif;padding-left:20px}
+blockquote cite{display:block;font:400 14px Inter,sans-serif;color:var(--mute);margin-top:10px;font-style:normal}
+ul.facts{margin:0;padding-left:18px}ul.facts li{margin-bottom:8px}
+@media(max-width:820px){.proj .top,.two{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
+</style>
+
+<section class="proj" id="easenest" style="background:var(--tealbg)"><div class="w">
+  <div class="top">
+    <div><p class="kick" style="color:var(--teal)">Project 1 · Getting from A to B in New York City</p><h2>EaseNest: a stroller that can take the stairs</h2></div>
+    <div>
+      <p>In New York, most subway stations and nearly every brownstone put a staircase between you and the door. Today the only way through is to lift the stroller with the baby still inside.</p>
+      <p>EaseNest is a short motorized track that clamps under the stroller. At the stairs it tilts down onto the steps and carries the stroller up or down while you hold the handle, and the bassinet stays close to level the whole way.</p>
+      <div class="meta"><span><b>Type</b> Team project</span><span><b>Tools</b> CAD (STEP), motion studies, Kling, Vizcom</span><span><b>Class</b> HCDI, Columbia</span></div>
+    </div>
+  </div>
+
+  <figure class="fig"><img src="img/ease_steps.jpg" alt="Three renders: the track swings down at the bottom of the stairs, the stroller climbs, then the track folds away on flat ground"><figcaption>1. A tilt sensor reads the slope and the track swings down onto the step edges. 2. The motor drives both belts up while you walk backward holding the handle. 3. On flat ground the track folds up between the axles.</figcaption></figure>
+
+  <div class="two">
+    <img src="img/ease_how.jpg" alt="Labeled diagram of the kit: battery, tilt sensor, drive motor and brake, pivot, tilt actuator and two motorized belts">
+    <div>
+      <h3 style="font-size:24px;margin-bottom:14px">How it works</h3>
+      <ul class="facts">
+        <li><b>Two motorized belts,</b> about 85 cm long, grip the step edges.</li>
+        <li><b>Tilt actuator</b> swings the track around a pivot, with up to 187 mm of travel.</li>
+        <li><b>Tilt sensor</b> keeps the bassinet 2 to 4° head-up, never head-down.</li>
+        <li><b>Drive motor and brake</b> do the lifting; the brake locks if the motor stops or loses power.</li>
+        <li><b>18 V power-tool battery,</b> good for about 1,000 steps per charge.</li>
+        <li>Clamps to supported strollers with no drilling. <b>4.4 kg</b> target weight.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div><h3>Research</h3><p>We interviewed parents in New York who carry strollers up stairs.</p><blockquote style="font-size:19px;padding:0;margin-top:12px">“I think this is a really smart idea, with a clear addressable market.”<cite>Aisha Sesay, a parent we interviewed in New York</cite></blockquote></div>
+    <div><h3>Virtual prototype</h3><p>A full CAD model of a real bassinet stroller with the kit clamped on, plus motion studies of the track dropping into place, climbing and folding away.</p></div>
+    <div><h3>Stability check</h3><div class="big"><b>28–37°</b></div><p>Across stairs in that range, the center of gravity stays at least 33 mm inside the track’s safe zone.</p></div>
+  </div>
+
+  <figure class="fig"><img src="img/ease_experience.jpg" alt="Five-step storyboard: roll up to the stairs, track drops into place, walk up with the stroller, stop whenever you want, roll away"><figcaption>The ideal experience: it should feel like a ramp shows up wherever there are stairs.</figcaption></figure>
+  <figure class="fig" style="margin:0"><img src="img/ease_prototype_slide.jpg" alt="Prototype slide with the CAD model, an AI-generated stoop scene and a table of main components with target weights"><figcaption>Prototype: CAD model, AI street scene and the main components with target weights.</figcaption></figure>
+</div></section>
+
+<section class="proj" id="shoe" style="background:var(--winebg)"><div class="w">
+  <div class="top">
+    <div><p class="kick" style="color:var(--wine)">Project 2 · Co-created design</p><h2>Designing the Perfect Shoe</h2></div>
+    <div>
+      <p><b>A dressed-up ballerina that can survive campus.</b> I designed this shoe with my classmate Meryem, around what she actually wears and values.</p>
+      <p>For Meryem, appearance is not separate from function: if a shoe does not fit her style, she won’t choose it often enough for its comfort to matter.</p>
+      <div class="meta"><span><b>Type</b> Co-design with a classmate</span><span><b>Tools</b> Interviews, hand sketching, AI comparison</span><span><b>Class</b> HCDI, Columbia</span></div>
+    </div>
+  </div>
+
+  <figure class="fig"><img src="img/shoe_sketch.jpg" alt="Three burgundy shoe sketches: kitten heel, chunky heel, and a flat"><figcaption>The refined co-created shoe in three versions: kitten heel, chunky heel and flat.</figcaption></figure>
+
+  <div class="cols">
+    <div><h3>Preferred heel height</h3><div class="big"><b>2.5”</b></div><p>Closer to the height she likes, while still more practical than the original 3”.</p></div>
+    <div><h3>Velvet + lace</h3><p>Burgundy velvet-touch upper, dark-brown accents and subtle lace. Dark brown replaces black so it blends with the burgundy.</p></div>
+    <div><h3>Two heel options</h3><p>A kitten heel for her preferred look, and a chunky detachable heel when the pavement calls for it.</p></div>
+  </div>
+
+  <div style="max-width:780px;margin:10px 0 34px">
+    <div>
+      <h3 style="font-size:24px;margin-bottom:14px">Why Meryem chose this design</h3>
+      <ul class="facts">
+        <li><b>It looks like a shoe she would choose.</b> She preferred the original to the AI version, which felt bulky and too close to a sneaker.</li>
+        <li><b>Aesthetics are part of the value.</b> She loves dressing up, and the lace gives her the detail she likes without making the shoe hard to style.</li>
+        <li><b>Comfort is built in, not bulky.</b> Full-length memory foam, and a seamless microfiber collar against blisters, since she wears flats without socks.</li>
+        <li><b>The heel reflects her real preference.</b> A kitten heel with a wider base, so it catches less in campus cracks.</li>
+        <li><b>Flexibility covers the exceptions.</b> The detachable chunky heel is a second option, not the default look.</li>
+      </ul>
+    </div>
+  </div>
+  <p style="font:600 clamp(19px,2vw,23px)/1.4 Manrope,sans-serif;max-width:40em;margin:6px 0 0">The result is not simply the most comfortable shoe. It is the most comfortable version of the shoe Meryem wants to wear.</p>
+</div></section>
+
+<style>
+.photo{padding:clamp(48px,7vw,88px) 0;background:var(--bg)}
+.photo .note{display:inline-block;border:1px solid var(--line);border-radius:22px;padding:6px 16px;font-size:14px;color:var(--mute);margin-bottom:16px}
+.photo h2{font-size:clamp(28px,3.2vw,40px);margin-bottom:12px}
+.grid{columns:3 260px;column-gap:14px;margin-top:30px}
+.grid img{width:100%;margin:0 0 14px;break-inside:avoid;border-radius:10px}
+</style>
+<section class="photo" id="photography"><div class="w">
+  <span class="note">Personal work · not part of HCDI coursework</span>
+  <h2>Photography</h2>
+  <p style="color:var(--mute);max-width:40em">Photography is my side job and passion. These are photos I’ve taken over the years.</p>
+  <div class="grid" id="grid"></div>
+</div></section>
+<script>{const g=document.getElementById('grid');for(let i=1;i<=30;i++){const im=new Image();im.alt='Photograph '+i;im.loading='lazy';im.onerror=()=>im.remove();im.src='photos/'+i+'.jpg';g.appendChild(im)}}</script>
+
+<style>
+footer{padding:clamp(48px,7vw,80px) 0;border-top:1px solid var(--line)}
+footer .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+footer h2{font-size:clamp(28px,3.4vw,38px)}
+footer p{color:var(--mute)}
+@media(max-width:820px){footer .w{grid-template-columns:1fr}}
+</style>
+<footer id="about"><div class="w">
+  <h2>About me</h2>
+  <div>
+    <p style="color:var(--ink)">I’m a sophomore at Columbia University studying Operations Research: Financial Engineering, with minors in History and Economics. I like problems where data and people meet: who uses the thing, and what would make them actually choose it.</p>
+    <p>Work shown in the two projects above was completed for Human-Centered Design &amp; Innovation (HCDI), Columbia University, fall 2026. The Photography section is personal work.</p>
+      </div>
+</div></footer>
+</body></html>
